@@ -94,8 +94,3 @@
 # gcd=a
 # lcm=((x*y)//gcd)
 # print(lcm)
-
-a="7/30"
-b="11/42"
-c=int(a)+int(b)
-print(c)
