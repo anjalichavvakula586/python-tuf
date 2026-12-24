@@ -77,11 +77,11 @@
 
 
 """Euclidean approach """
-# a=48
-# b=18
-# while b!=0:
-#     a,b=b,a%b
-# print(a)
+a=48
+b=18
+while b!=0:
+    a,b=b,a%b
+print(a)
 
 """5.Lcm of two numbers"""
 
